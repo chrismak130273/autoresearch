@@ -1,0 +1,17 @@
+# Data (regenerate with generate_sample_data.py; real CSVs stay local)
+data/
+# Iteration snapshots and run logs
+iter*/
+*.log
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+# Notes the loop writes (optional; keep results.tsv itself)
+backtest-*.md
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
