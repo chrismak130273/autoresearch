@@ -1,0 +1,15 @@
+# loop.run.yaml — bindings for the autoresearch loop
+
+metric: in-sample total P&L ($) from eval.py ("metric:" line, higher is better)
+run_cmd: python eval.py
+entrypoint: eval.py
+editable_files:
+  - example_strategy.py   # ONLY the parameter block at the top (see program.md)
+  sandbox_root: .
+  iter_strategy: snapshots   # one folder per run under iter<N>/ (safer than branches)
+  gate: in-sample 18 months / out-of-sample 6 months, split by entry date
+  oos_gate: out-of-sample total P&L must stay >= $0 to keep a change
+  budget_per_run: eval.py runs in seconds on the sample data; no wall-clock cap needed
+  max_iterations: 20    # hard cap for the first run; raise only with the user's say-so
+  stop_after_no_improve: 5   # stop after 5 consecutive iterations with no metric improvement
+  
