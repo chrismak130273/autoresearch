@@ -1,0 +1,3 @@
+iter  metric_in_pnl  oos_pnl  avg_r_in  win_rate_in  trades_in  status  description
+0	-163.68	12.68	-0.34	30.0	10	baseline	baseline: SMA crossover 20/50, stop 5%, target 10%, time exit 5 (synthetic data)
+1	-71.35	70.05	-0.14	30.0	10	keep	FAST_SMA 20->24 (metric -164->-71, OOS +13->+70, gate passes; kept per rule)
